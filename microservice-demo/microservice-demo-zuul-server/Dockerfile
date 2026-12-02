@@ -1,4 +1,6 @@
-FROM openjdk:11.0.2-jre-slim
-COPY target/microservice-demo-zuul-server-0.0.1-SNAPSHOT.jar .
-CMD /usr/bin/java -Xmx600m -Xms600m -jar microservice-demo-zuul-server-0.0.1-SNAPSHOT.jar
+FROM eclipse-temurin:11.0.33.1_1-jre-noble
+WORKDIR /app
+COPY --chown=10001:10001 target/microservice-demo-zuul-server-0.0.1-SNAPSHOT.jar app.jar
+USER 10001:10001
+CMD ["java", "-Xmx600m", "-Xms600m", "-jar", "app.jar"]
 EXPOSE 8080
