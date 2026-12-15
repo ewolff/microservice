@@ -1,0 +1,4 @@
+**
+!target/
+target/*
+!target/microservice-demo-turbine-server-0.0.1-SNAPSHOT.jar
