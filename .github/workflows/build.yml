@@ -20,4 +20,4 @@ jobs:
     - name: Build microservices with Maven
       run: cd microservice-demo && ./mvnw -B package --file pom.xml
     - name: Create Docker images 
-      run: cd docker && docker-compose build
+      run: cd docker && docker compose build
